@@ -1,0 +1,3 @@
+This folder holds one guide per team member.
+Each person adds docs/<yourname>-guide.md on their own feature branch (Exercise 2).
+This placeholder can be deleted once the first guide is merged.
