@@ -5,7 +5,7 @@
 2. Pull `main` before creating a branch.
 3. Write commit messages in the imperative: "Add notes", not "added stuff".
 
-## Something I learned
+## Lessons
 A file named `CLAUDE` is not the same as `CLAUDE.md`. Extensions matter.
 
 ## Question for my reviewer
